@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <h1 class="title">To Do</h1>
+      <p class="subtitle">One task at a time.</p>
+    </header>
+
+    <main class="main">
+      <form class="add-form" id="addForm" aria-label="Add new task">
+        <input
+          type="text"
+          class="add-input"
+          id="addInput"
+          placeholder="What needs doing?"
+          autocomplete="off"
+          maxlength="280"
+          aria-label="New task text"
+        >
+        <button type="submit" class="add-btn" id="addBtn" aria-label="Add task">
+          Add
+        </button>
+      </form>
+
+      <ul class="task-list" id="taskList" aria-label="Task list">
+        <!-- Tasks injected by JS -->
+      </ul>
+
+      <div class="footer-actions" id="footerActions" hidden>
+        <button type="button" class="clear-btn" id="clearCompleted" aria-label="Clear completed tasks">
+          Clear completed
+        </button>
+        <span class="count" id="taskCount" aria-live="polite"></span>
+      </div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
